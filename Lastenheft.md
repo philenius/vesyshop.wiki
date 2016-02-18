@@ -1,4 +1,4 @@
-* Es soll eine Webapplikation mit Java entwickelt werden, welche auf einem Apache oder Lighttpd lauffähig ist.
+* Es soll eine Webapplikation mit Java entwickelt werden, welche auf einem Apache oder Lighttpd-Webserver lauffähig ist.
 * Die Webanwendung soll einen Web-Shop darstellen.
 * Die Anwendung soll beliebig skalierbar sein, d.h. es sollen beliebig viele Server hinzugefügt oder entfernt werden können.
   * Manuelle Skalierung (in einem ersten Schritt)
