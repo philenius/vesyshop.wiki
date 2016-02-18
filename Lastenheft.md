@@ -21,3 +21,4 @@
 * Der Kunde soll mit geographisch nächstliegenden Infrastruktur bedient werden.
 * In der letzten Vorlesung wird eine 5 minütige Live-Demo erwartet.
 
+![This patrick.](patrick.gif)
