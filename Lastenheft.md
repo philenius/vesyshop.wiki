@@ -13,7 +13,6 @@
 * Der Web-Shop soll Produkte, Kunden und Waren (im Warenkorb) umfassen.
 * Es soll für den Kunden möglich sein, Produkte in den Warenkorb zu legen.
 * Der Kunde soll seine Bestellung abschließen können.
-* Der Kunde soll sich später einloggen können, um seinen Bestellstatus und vorige Bestelldetails einzusehen.
 * Der Bezahlvorgang soll als Stub eingeplant werden.
 * Die Session des Kunden soll getrackt und aufrechterhalten werden. Die Session darf nicht durch einen Server-Absturz verloren gehen. Die aktuelle Session soll auf allen Servern verfügbar sein.
 * Der Kunde soll mit geographisch nächstliegenden Infrastruktur bedient werden.
