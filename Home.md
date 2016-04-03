@@ -1,7 +1,7 @@
 Welcome to the vesyshop wiki!
 
 
-Azfgaben:
+Aufgaben:
 
 - [x] Lastenheft
 - [x] Entity Relationship Modell
