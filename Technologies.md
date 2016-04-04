@@ -1,5 +1,8 @@
 # Technologies
 
+## DNS
+* BIND
+
 ## Website
 * Servlets + JSP
 * ~~Spring Framework~~
@@ -10,6 +13,6 @@
 * ~~Apache CouchDB~~
 
 ## Web server
-* Apache (load balancer)
+* ~~Apache~~
 * Apache Tomcat (hosts the web app)
 * ~~nginx~~

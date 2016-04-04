@@ -4,13 +4,13 @@
 - [x] Lastenheft
 - [x] Entity Relationship Modell
 - [ ] JSP and servlets (Phil)
-- [ ] Load balancing (Phil)
+- [x] Load balancing (Phil)
 - [ ] MongoDB (Leo)
 - create virtual machines:
-    - [ ] standard Debian (Phil)
-    - [ ] Apache
+    - [x] standard Debian (Phil)
+    - [x] DNS
     - [ ] MongoDB
     - [ ] Tomcat
 - [ ] class for database connection + migrations + virtual machines with MongoDB (Leo)
-- [ ] create list with all static IP addresses
+- [x] create list with all static IP addresses
 - [x] buy router
