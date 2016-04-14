@@ -1,7 +1,7 @@
 # Technologies
 
 ## DNS
-* BIND
+* BIND9
 
 ## Website
 * Servlets + ~~JSP~~ AngularJS
