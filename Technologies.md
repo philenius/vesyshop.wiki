@@ -4,7 +4,7 @@
 * BIND
 
 ## Website
-* Servlets + JSP
+* Servlets + ~~JSP~~ AngularJS
 * ~~Spring Framework~~
 * ~~Play~~
 
