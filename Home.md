@@ -5,12 +5,12 @@
 - [x] Entity Relationship Modell
 - [ ] JSP and servlets (Phil)
 - [x] Load balancing (Phil)
-- [ ] MongoDB (Leo)
+- [x] MongoDB (Leo)
 - create virtual machines:
     - [x] standard Debian (Phil)
     - [x] DNS
-    - [ ] MongoDB
-    - [ ] Tomcat
-- [ ] class for database connection + migrations + virtual machines with MongoDB (Leo)
+    - [x] MongoDB
+    - [x] Tomcat
+- [x] class for database connection + migrations + virtual machines with MongoDB (Leo)
 - [x] create list with all static IP addresses
 - [x] buy router
