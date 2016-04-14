@@ -3,7 +3,7 @@
 # TODO
 - [x] Lastenheft
 - [x] Entity Relationship Modell
-- [ ] JSP and servlets (Phil)
+- [ ] Servlets and AngularJS (Phil)
 - [x] Load balancing (Phil)
 - [x] MongoDB (Leo)
 - create virtual machines:
